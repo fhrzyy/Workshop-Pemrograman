@@ -1,4 +1,5 @@
 import java.util.Scanner;
+// Program digunakan untuk mengkonversi suhu dari Celcius ke Fahrenheit
 
 public class Suhu {
     public static void main(String[] args) {

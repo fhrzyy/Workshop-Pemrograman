@@ -1,4 +1,6 @@
 public class BilanganGanjil {
+// Program digunakan untuk mencetak bilangan ganjil
+
     public static void main(String[] args) {
         // Inisialisasi variabel Bil dengan nilai awal 10 sesuai flowchart
         int bil = 10;

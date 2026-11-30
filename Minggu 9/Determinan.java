@@ -1,4 +1,5 @@
 import java.util.Scanner;
+// Program digunakan untuk menghitung determinan dari persamaan kuadrat
 
 public class Determinan {
     public static void main(String[] args) {

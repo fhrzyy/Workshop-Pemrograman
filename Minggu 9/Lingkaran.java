@@ -1,4 +1,5 @@
 import java.util.Scanner;
+// Program digunakan untuk menghitung luas dan keliling lingkaran
 
 public class Lingkaran {
     public static void main(String[] args) {
