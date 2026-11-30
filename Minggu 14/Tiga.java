@@ -29,7 +29,7 @@ public class Tiga {
             stack.push(nilai % 2);
             nilai = nilai / 2;
         }
-
+        
         // i=2; i<=8; i++ -> bit[i] = stack.pop()
         for (i = 2; i <= 8; i++) {
             bit[i] = stack.pop();
