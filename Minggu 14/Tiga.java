@@ -1,5 +1,6 @@
 import java.util.Scanner;
 import java.util.Stack;
+// Program digunakan untuk Konversi Bilangan Desimal Negatif ke Biner (maksimum bilangan=-127). 
 
 public class Tiga {
     public static void main(String[] args) {

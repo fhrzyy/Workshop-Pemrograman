@@ -1,6 +1,6 @@
 import java.util.Scanner;
 import java.util.Stack;
-
+// Program mengubah desimal ke biner dengan rentang (0-255)
 public class Dua {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);

@@ -1,4 +1,5 @@
 import java.util.Scanner;
+// Program digunakan untuk mengubah bilangan biner menjadi desimal sesuai flowchart
 
 public class Satu {
     public static void main(String[] args) {
