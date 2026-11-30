@@ -1,4 +1,5 @@
 import java.util.Scanner;
+// Program untuk menampilkan pola tumpukan angka sesuai jumlah tumpukan yang dimasukkan
 
 public class kasus2 {
     public static void main(String[] args) {

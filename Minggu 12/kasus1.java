@@ -1,4 +1,5 @@
 import java.util.Scanner;
+// Program kalkultor sederhana
 
 public class kasus1 {
     public static void main(String[] args) {

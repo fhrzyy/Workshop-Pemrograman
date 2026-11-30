@@ -1,4 +1,5 @@
 import java.util.Scanner;
+// Program untuk menghitung jumlah bola dalam pola triangular sesuai jumlah tumpukan yang dimasukkan
 
 public class soal_latihan {
     public static void main(String[] args) {

@@ -1,4 +1,5 @@
 import java.util.Scanner;
+// Program untuk mengonversi jumlah detik menjadi hari, jam, menit, dan detik
 
 public class konversihari {
     public static void main(String[] args) {
