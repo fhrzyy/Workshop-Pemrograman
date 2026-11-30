@@ -1,4 +1,5 @@
 import java.util.Scanner;
+// Program digunakan untuk menentukan apakah suatu tahun merupakan tahun kabisat atau bukan
 
 public class TahunKabisat {
     public static void main(String[] args) {

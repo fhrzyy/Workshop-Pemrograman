@@ -1,4 +1,6 @@
 public class bilgenap {
+// Program digunakan untuk mencetak bilangan genap yang bukan kelipatan 4
+
     public static void main(String[] args) {
         int Bil = 2, n = 5, i = 1;
 

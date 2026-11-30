@@ -1,4 +1,5 @@
 import java.util.Scanner;
+// Program digunakan untuk menghitung diskon pembelian
 
 public class diskon {
     public static void main(String[] args) {
