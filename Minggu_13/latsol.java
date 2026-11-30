@@ -1,5 +1,6 @@
 import java.util.Scanner;
 import java.util.Stack;
+// Program digunakan untuk mengecek apakah kalimat yang dimasukkan merupakan palindrom atau bukan menggunakan stack
 
 public class latsol {
     public static void main(String[] args) {

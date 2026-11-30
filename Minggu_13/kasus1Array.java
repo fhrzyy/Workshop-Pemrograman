@@ -1,4 +1,5 @@
 import java.util.Scanner;
+// Program digunakan untuk membalikkan kalimat sesuai karakter menggunakan stack (array of character)
 
 public class kasus1Array {
     public static void main(String[] args) {

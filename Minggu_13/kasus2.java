@@ -1,5 +1,6 @@
 import java.util.Scanner;
 import java.util.Stack;
+// Program digunakan untuk membalikkan bilangan sesuai digit menggunakan stack
 
 public class kasus2 {
     public static void main(String[] args) {
